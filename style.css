@@ -1,0 +1,42 @@
+div{
+    height: 50px;
+    background-color: aqua;
+    animation-name: example;
+    animation-duration: 5s;
+    animation-direction: alternate;
+}
+@keyframes example{
+    0%{
+         background-color: black;
+    }
+    10%{
+        background-color: green;
+    }
+    20%{
+        background-color: brown;
+    }
+    30%{
+        background-color: rgb(166, 223, 10);
+    }
+        40%{
+        background-color: rgb(103, 148, 81);
+    }
+        50%{
+        background-color: brown;
+    }
+        60%{
+        background-color: rgb(234, 245, 113);
+    }
+        70%{
+        background-color: rgb(63, 156, 227);
+    }
+        80%{
+        background-color: rgb(172, 133, 133);
+    }
+        90%{
+        background-color: rgba(180, 0, 0, 0.349);
+    }
+        100%{
+        background-color: rgb(144, 223, 255);
+    }
+}
